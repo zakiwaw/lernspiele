@@ -1,1 +1,52 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Superhelden Mathe für Noah"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet"/><title>Superhelden Mathe</title><script>window.addEventListener("error",function(e){e.error instanceof DOMException&&"DataCloneError"===e.error.name&&e.message&&e.message.includes("PerformanceServerTiming")&&(e.stopImmediatePropagation(),e.preventDefault())},!0)</script><script defer="defer" src="./static/js/main.74b733e4.js"></script><link href="./static/css/main.bdce8c52.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="default"/>
+<meta name="apple-mobile-web-app-title" content="Superhelden Mathe"/>
+<meta name="theme-color" content="#fbe3c4"/>
+<meta name="description" content="Superhelden Mathe – Plus- und Minus-Aufgaben für Kinder"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet"/>
+<title>Superhelden Mathe – Plus &amp; Minus</title>
+<script defer="defer" src="./static/js/app.js"></script>
+<link href="./static/css/main.bdce8c52.css" rel="stylesheet">
+<style>
+/* Kombi-App: 4 Modus-Buttons als 2x2 (Plus oben, Minus unten) + grüner Button */
+.levels{flex-wrap:wrap}
+.level-btn{flex:1 1 40%}
+.lvl-green{background:linear-gradient(180deg,#b8e39a,#7bc74d);color:#fff}
+.sound-credit{font-size:.68rem;opacity:.55;text-align:center;margin-top:6px}
+/* Minus-Wegtipp: große, antipbare Sterne in Heldenfarben */
+.tap-area{margin-top:1cqw;text-align:center}
+.tap-hint-row{display:flex;align-items:center;justify-content:center;gap:2cqw;margin-bottom:.8cqw}
+.tap-hint{font-size:2.9cqw;font-weight:700;color:#2b1d7a}
+.tap-hint.tap-pulse{animation:tapPulse .5s ease}
+@keyframes tapPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12);color:#ff3344}}
+.tap-area.tap-done .tap-hint{color:#2e8b2e}
+.tap-objects{display:flex;flex-wrap:wrap;gap:1cqw;justify-content:center}
+.tap-obj{width:var(--tap-size);height:var(--tap-size);padding:0;border:none;background:transparent;cursor:pointer;position:relative;-webkit-tap-highlight-color:transparent}
+.tap-obj .tap-star{width:100%;height:100%;display:block;filter:drop-shadow(0 .4cqw .4cqw rgba(0,0,0,.25))}
+.tap-obj.tapped{border:.35cqw dashed rgba(43,29,122,.35);border-radius:50%}
+.tap-obj.tapped .tap-star{opacity:0}
+.tap-obj.tapping.tap-anim-fly .tap-star{animation:tapFly .6s ease-in forwards}
+.tap-obj.tapping.tap-anim-pop .tap-star{animation:tapPop .6s ease-in forwards}
+.tap-obj.tapping.tap-anim-spin .tap-star{animation:tapSpin .6s ease-in forwards}
+.tap-obj.tap-back .tap-star{animation:tapBack .35s ease-out}
+@keyframes tapFly{to{transform:translateY(-14cqw) rotate(540deg) scale(.1);opacity:0}}
+@keyframes tapPop{30%{transform:scale(1.35);opacity:1}100%{transform:scale(0);opacity:0}}
+@keyframes tapSpin{to{transform:rotate(720deg) scale(0);opacity:0}}
+@keyframes tapBack{0%{transform:scale(0);opacity:0}70%{transform:scale(1.2);opacity:1}100%{transform:scale(1);opacity:1}}
+.tap-area.tap-locked .tap-obj{pointer-events:none}
+.tap-back-btn{display:inline-flex;align-items:center;gap:.8cqw;font-size:2.4cqw;font-weight:700;color:#2b1d7a;background:#fff;border:.3cqw solid #2b1d7a;border-radius:2cqw;padding:.5cqw 1.8cqw;cursor:pointer}
+.tap-back-btn svg{width:2.4cqw;height:2.4cqw}
+</style>
+</head>
+<body>
+<noscript>Du musst JavaScript aktivieren, um die App zu nutzen.</noscript>
+<div id="root"></div>
+</body>
+</html>
